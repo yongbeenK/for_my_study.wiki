@@ -15,4 +15,11 @@ Ybuilder
 Yconf
 Yenv
 
+Verdi
+Simvision
+Vmanager
+IMC
+
+
+
 For SoC Engineer
